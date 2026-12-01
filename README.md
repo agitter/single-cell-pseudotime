@@ -974,7 +974,11 @@ Software: https://github.com/ranzhanglab/Cavebear
 
 Manuscript: [Reference-guided pseudotime inference across species and biological contexts](https://doi.org/10.64898/2026.09.04.749461)
 
+### scMultiSDE
 
+Software: https://github.com/hwxing3259/mtscvae
+
+Manuscript: [scMultiSDE: Learning stochastic developmental dynamics from unpaired multimodal single-cell data](https://doi.org/10.64898/2026.11.28.769723)
 
 
 
